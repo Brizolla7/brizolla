@@ -1,0 +1,908 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="BRIZOLLA Locações - Caminhões com cesto aéreo e munck em Cascavel, Paraná.">
+
+    <meta name="theme-color" content="#111419">
+
+    <title>BRIZOLLA Locações</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header class="header">
+        <div class="container nav">
+
+            <a class="brand" href="#inicio">
+                <img class="brand-logo" src="IMG/logo-brizolla.png" alt="Brizolla Locações">
+            </a>
+
+            <button class="menu-toggle"
+                aria-expanded="false"
+                aria-controls="menu"
+                aria-label="Abrir menu">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav id="menu">
+
+                <a href="#inicio" class="nav-active">Início</a>
+                <a href="#frota">Frota</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#localizacao">Localização</a>
+
+                <a class="button button-small" href="#contato">
+                    Solicitar orçamento
+                </a>
+
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- CAPA PRINCIPAL -->
+        <section class="hero" id="inicio">
+
+            <div class="container hero-grid">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">
+                        <span class="status-line"></span>
+                        BRIZOLLA LOCAÇÕES · CASCAVEL, PR
+                    </p>
+
+                    <h1>
+                        Força para ir<br>
+                        <em>mais alto.</em>
+                    </h1>
+
+                    <p>
+                        Locação de caminhões com cesto aéreo
+                        e caminhão munck para trabalhos em altura
+                        e movimentação de cargas.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a class="button" href="#frota">
+                            Explorar frota ↗
+                        </a>
+
+                        <a class="button button-outline" href="#contato">
+                            Solicitar orçamento
+                        </a>
+
+                    </div>
+
+                    <div class="hero-location">
+                        <span class="location-dot"></span>
+                        Sediada em Cascavel, Paraná
+                    </div>
+
+                    <img class="section-brand-logo" src="IMG/logo-brizolla.png" alt="Brizolla Locações">
+
+                </div>
+
+                <!-- CARROSSEL -->
+                <div class="hero-visual">
+
+                    <div class="hero-frame">
+
+                        <img id="hero-image"
+                            src="IMG/constellation.jpg"
+                            alt="VW Constellation 24-250">
+
+                        <div class="hero-caption">
+
+                            <span id="hero-category">MUNCK</span>
+
+                            <strong id="hero-name">
+                                VW Constellation 24-250
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <div class="hero-controls">
+
+                        <button class="arrow"
+                            id="previous-slide"
+                            aria-label="Foto anterior">
+                            ←
+                        </button>
+
+                        <div class="hero-progress" id="hero-dots"></div>
+
+                        <button class="arrow"
+                            id="next-slide"
+                            aria-label="Próxima foto">
+                            →
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EMPRESAS PARCEIRAS -->
+        <section id="parceiros" class="section partners">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">PARCERIAS</p>
+                        <h2>Empresas parceiras.</h2>
+                    </div>
+
+                    <p>Empresas que trabalham com a BRIZOLLA Locações.</p>
+
+                </div>
+
+                <div class="partners-grid">
+
+                    <article class="partner-card">
+                        <img class="partner-logo ecosul-logo"
+                            src="IMG/ecosul.png"
+                            alt="Ecosul">
+                        <p>Rio Grande do Sul</p>
+                    </article>
+
+                    <article class="partner-card">
+                        <img class="partner-logo"
+                            src="IMG/ecoponte.png"
+                            alt="Ecoponte">
+                        <p>Rio de Janeiro</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ESTATÍSTICAS -->
+        <div class="stats">
+            <div class="container stats-grid">
+
+                <div>
+                    <strong>04</strong>
+                    <span>Veículos na frota</span>
+                </div>
+
+                <div>
+                    <strong>03</strong>
+                    <span>Veículos com cesto aéreo</span>
+                </div>
+
+                <div>
+                    <strong>01</strong>
+                    <span>Caminhão munck</span>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- FROTA -->
+        <section id="frota" class="section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <p class="eyebrow">FROTA BRIZOLLA</p>
+
+                        <h2>
+                            O equipamento certo<br>
+                            para cada serviço.
+                        </h2>
+                    </div>
+
+                    <p>
+                        Conheça nossos veículos disponíveis
+                        para locação.
+                    </p>
+
+                </div>
+
+                <!-- FILTROS -->
+                <div class="filters">
+
+                    <button class="filter active"
+                        data-filter="todos"
+                        aria-pressed="true">
+                        Todos os veículos
+                    </button>
+
+                    <button class="filter"
+                        data-filter="cesto"
+                        aria-pressed="false">
+                        Cesto aéreo
+                    </button>
+
+                    <button class="filter"
+                        data-filter="munck"
+                        aria-pressed="false">
+                        Munck
+                    </button>
+
+                </div>
+
+                <div class="fleet-grid">
+
+                    <!-- VOLKSWAGEN 5-140 -->
+                    <article class="vehicle"
+                        data-category="cesto"
+                        data-description="Caminhão equipado com cesto aéreo que alcança até 11 metros de altura total, considerando o operador. Conta com 4 patolas, que dão mais estabilidade durante a operação. Indicado para manutenção elétrica e de iluminação, fachadas, instalação de placas e poda de árvores.">
+
+                        <button type="button"
+                            class="photo vehicle-photo"
+                            data-photo="IMG/vw-5-140.jpg"
+                            data-alt="Volkswagen 5-140">
+
+                            <img src="IMG/vw-5-140.jpg"
+                                alt="Volkswagen 5-140"
+                                loading="lazy">
+
+                            <span class="type">CESTO AÉREO</span>
+
+                            <span class="photo-expand">⤢</span>
+
+                        </button>
+
+                        <div class="vehicle-body">
+
+                            <h3>Volkswagen 5-140</h3>
+
+                            <p>Caminhão com cesto aéreo</p>
+
+                            <dl>
+
+                                <div>
+                                    <dt>Ano</dt>
+                                    <dd>2012</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Altura máxima</dt>
+                                    <dd>11 m</dd>
+                                </div>
+
+                            </dl>
+
+                            <button type="button" class="vehicle-cta"
+                                data-vehicle-details="Volkswagen 5-140 — 11 m"
+                                aria-haspopup="dialog">
+                                Descrição do veículo
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <!-- TOYOTA HILUX -->
+                    <article class="vehicle"
+                        data-category="cesto"
+                        data-description="Camionete equipada com cesto aéreo que alcança até 11 metros de altura total, considerando o operador. Possui 3 patolas para apoio e estabilidade, unindo bom alcance à agilidade de um veículo compacto. Ideal para serviços de elétrica, iluminação, telecomunicações e manutenção predial.">
+
+                        <button type="button"
+                            class="photo vehicle-photo"
+                            data-photo="IMG/hilux.jpg"
+                            data-alt="Toyota Hilux">
+
+                            <img src="IMG/hilux.jpg"
+                                alt="Toyota Hilux"
+                                loading="lazy">
+
+                            <span class="type">CESTO AÉREO</span>
+
+                            <span class="photo-expand">⤢</span>
+
+                        </button>
+
+                        <div class="vehicle-body">
+
+                            <h3>Toyota Hilux</h3>
+
+                            <p>Cabine simples com cesto aéreo</p>
+
+                            <dl>
+
+                                <div>
+                                    <dt>Ano</dt>
+                                    <dd>2015</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Altura máxima</dt>
+                                    <dd>11 m</dd>
+                                </div>
+
+                            </dl>
+
+                            <button type="button" class="vehicle-cta"
+                                data-vehicle-details="Toyota Hilux — 11 m"
+                                aria-haspopup="dialog">
+                                Descrição do veículo
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <!-- FORD F-250 -->
+                    <article class="vehicle"
+                        data-category="cesto"
+                        data-description="Camionete equipada com cesto aéreo que alcança até 8 metros de altura total, considerando o operador. Conta com 2 patolas e é uma opção prática para trabalhos em altura moderada, como troca de lâmpadas, reparos em fachadas, instalação de câmeras e pequenas manutenções.">
+
+                        <button type="button"
+                            class="photo vehicle-photo"
+                            data-photo="IMG/f250.jpg"
+                            data-alt="Ford F-250">
+
+                            <img src="IMG/f250.jpg"
+                                alt="Ford F-250"
+                                loading="lazy">
+
+                            <span class="type">CESTO AÉREO</span>
+
+                            <span class="photo-expand">⤢</span>
+
+                        </button>
+
+                        <div class="vehicle-body">
+
+                            <h3>Ford F-250</h3>
+
+                            <p>Caminhonete com cesto aéreo</p>
+
+                            <dl>
+
+                                <div>
+                                    <dt>Ano</dt>
+                                    <dd>2007</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Altura máxima</dt>
+                                    <dd>8 m</dd>
+                                </div>
+
+                            </dl>
+
+                            <button type="button" class="vehicle-cta"
+                                data-vehicle-details="Ford F-250 — 8 m"
+                                aria-haspopup="dialog">
+                                Descrição do veículo
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <!-- VW CONSTELLATION -->
+                    <article class="vehicle"
+                        data-category="munck"
+                        data-description="Caminhão equipado com munck Masal 45 T, que alcança até 21 metros de altura. É o veículo da frota com maior alcance, indicado para serviços em altura que exigem mais porte, como instalação de estruturas, placas e letreiros, manutenção industrial e predial e trabalhos em fachadas e coberturas.">
+
+                        <button type="button"
+                            class="photo vehicle-photo"
+                            data-photo="IMG/constellation.jpg"
+                            data-alt="VW Constellation 24-250">
+
+                            <img src="IMG/constellation.jpg"
+                                alt="VW Constellation 24-250"
+                                loading="lazy">
+
+                            <span class="type">MUNCK</span>
+
+                            <span class="photo-expand">⤢</span>
+
+                        </button>
+
+                        <div class="vehicle-body">
+
+                            <h3>VW Constellation 24-250</h3>
+
+                            <p>Caminhão com guindaste articulado</p>
+
+                            <dl>
+
+                                <div>
+                                    <dt>Ano</dt>
+                                    <dd>2012</dd>
+                                </div>
+
+                                <div>
+                                    <dt>Equipamento</dt>
+                                    <dd>Masal 45</dd>
+                                </div>
+
+                            </dl>
+
+                            <button type="button" class="vehicle-cta"
+                                data-vehicle-details="VW Constellation 24-250 — Masal 45"
+                                aria-haspopup="dialog">
+                                Descrição do veículo
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="note">
+                    As condições de operação e capacidade dos
+                    equipamentos devem ser confirmadas antes da locação.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- SERVIÇOS -->
+        <section id="servicos" class="section services">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="eyebrow">SERVIÇOS</p>
+
+                        <h2>
+                            Soluções para trabalhos<br>
+                            em altura e içamento.
+                        </h2>
+
+                    </div>
+
+                    <p>Equipamentos para diversas necessidades.</p>
+
+                </div>
+
+                <div class="service-grid">
+
+                    <article class="service">
+                        <span class="service-code">CESTO AÉREO</span>
+                        <h3>Poda de árvores</h3>
+                        <p>Acesso a áreas elevadas para poda e manutenção.</p>
+                    </article>
+
+                    <article class="service">
+                        <span class="service-code">CESTO AÉREO</span>
+                        <h3>Iluminação pública</h3>
+                        <p>Apoio a equipes habilitadas na manutenção de postes e luminárias.</p>
+                    </article>
+
+                    <article class="service">
+                        <span class="service-code">CESTO AÉREO</span>
+                        <h3>Decoração e eventos</h3>
+                        <p>Instalação de decorações e estruturas em altura.</p>
+                    </article>
+
+                    <article class="service">
+                        <span class="service-code">CESTO AÉREO</span>
+                        <h3>Fachadas</h3>
+                        <p>Acesso para manutenção, pintura e instalações.</p>
+                    </article>
+
+                    <article class="service">
+                        <span class="service-code">CESTO AÉREO</span>
+                        <h3>Manutenção predial</h3>
+                        <p>Apoio aos serviços em edifícios e galpões.</p>
+                    </article>
+
+                    <article class="service">
+                        <span class="service-code">MUNCK</span>
+                        <h3>Movimentação de cargas</h3>
+                        <p>Içamento de materiais conforme a capacidade do equipamento.</p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MAPA E GOOGLE STREET VIEW -->
+        <section class="section location" id="localizacao">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="eyebrow">LOCALIZAÇÃO</p>
+
+                        <h2>
+                            Nossa base.<br>
+                            <em>No oeste do Paraná.</em>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Conheça a sede da BRIZOLLA Locações
+                        e explore nossa localização.
+                    </p>
+
+                </div>
+
+                <div class="map-layout">
+
+                    <!-- MAPA DO BRASIL -->
+                    <div class="map-panel">
+
+                        <div class="map-toolbar">
+
+                            <span id="map-heading">BRASIL</span>
+
+                            <button id="reset-map"
+                                type="button"
+                                class="map-reset"
+                                hidden>
+                                ← Ver Brasil
+                            </button>
+
+                        </div>
+
+                        <div id="map"
+                            aria-label="Mapa interativo do Brasil">
+                            Carregando mapa...
+                        </div>
+
+                        <div class="map-footer">
+
+                            <button id="focus-pr"
+                                type="button"
+                                class="button button-outline"
+                                disabled>
+                                Explorar Paraná ↗
+                            </button>
+
+                            <p id="map-status"
+                                class="map-status"
+                                role="status">
+                                Estados atendidos em destaque no mapa.
+                            </p>
+
+                            <p class="map-source">
+                                Limites geográficos: IBGE.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- STREET VIEW E ENDEREÇO -->
+                    <div class="map-info street-view-card">
+
+                        <div class="street-view-heading">
+
+                            <span class="map-label">
+
+                                <span class="location-dot"></span>
+
+                                GOOGLE STREET VIEW
+
+                            </span>
+
+                            <a
+                                href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;pano=9wv9kNboGnmaIKGH_Uwbdw&amp;viewpoint=-24.9770199%2C-53.4829785&amp;heading=113.88&amp;pitch=-14.89"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                Abrir em 360° ↗
+
+                            </a>
+
+                        </div>
+
+                        <div class="street-view-frame">
+
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!4v1798466227463!6m8!1m7!1s9wv9kNboGnmaIKGH_Uwbdw!2m2!1d-24.97701986612438!2d-53.48297846265756!3f113.88!4f-14.89!5f0.7820865974627469"
+                                title="Google Street View da BRIZOLLA Locações"
+                                allowfullscreen
+                                loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin">
+
+                            </iframe>
+
+                        </div>
+
+                        <!-- ENDEREÇO DA EMPRESA -->
+                        <div class="company-address">
+
+                            <p class="map-label">SEDE DA EMPRESA</p>
+
+                            <h3>Cascavel</h3>
+
+                            <address>
+
+                                Rua Santa Bárbara, 742<br>
+
+                                Pioneiros Catarinenses<br>
+
+                                Cascavel - Paraná<br>
+
+                                CEP 85805-640
+
+                            </address>
+
+                        </div>
+
+                        <!-- ROTAS -->
+                        <div class="location-actions">
+
+                            <a class="button"
+                                href="https://www.google.com/maps/dir/?api=1&amp;destination=-24.9771073%2C-53.4828749"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                Como chegar ↗
+
+                            </a>
+
+                            <a class="button button-outline" href="#contato">
+                                Fale conosco
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ORÇAMENTO -->
+        <section class="section contact" id="contato">
+
+            <div class="container contact-grid">
+
+                <div>
+
+                    <p class="eyebrow">ORÇAMENTO</p>
+
+                    <h2>
+                        Vamos planejar<br>
+                        seu próximo serviço?
+                    </h2>
+
+                    <p>
+                        Informe o tipo de serviço, o local e o
+                        equipamento desejado.
+                    </p>
+
+                    <img class="section-brand-logo" src="IMG/logo-brizolla.png" alt="Brizolla Locações">
+
+                </div>
+
+                <form id="quote-form">
+
+                    <div class="form-row">
+
+                        <label>
+
+                            Nome
+
+                            <input name="nome"
+                                autocomplete="name"
+                                required
+                                placeholder="Seu nome">
+
+                        </label>
+
+                        <label>
+
+                            Telefone
+
+                            <input name="telefone"
+                                type="tel"
+                                autocomplete="tel"
+                                required
+                                placeholder="(00) 00000-0000">
+
+                        </label>
+
+                    </div>
+
+                    <label>
+
+                        Equipamento
+
+                        <select name="veiculo" id="vehicle-select">
+
+                            <option>Preciso de orientação</option>
+                            <option>Volkswagen 5-140 — 11 m</option>
+                            <option>Toyota Hilux — 11 m</option>
+                            <option>Ford F-250 — 8 m</option>
+                            <option>VW Constellation 24-250 — Masal 45</option>
+
+                        </select>
+
+                    </label>
+
+                    <label>
+
+                        Descrição do serviço
+
+                        <textarea name="servico"
+                            rows="4"
+                            required
+                            placeholder="Informe o local, o trabalho e a data desejada"></textarea>
+
+                    </label>
+
+                    <button class="button"
+                        type="submit"
+                        id="quote-button">
+                        Preparar solicitação
+                    </button>
+
+                    <p class="form-note" id="form-note">
+                        Depois de preparar, escolha enviar pelo WhatsApp,
+                        Gmail ou copiar o texto.
+                    </p>
+
+                    <div id="quote-result" hidden>
+
+                        <textarea id="quote-text"
+                            rows="7"
+                            aria-label="Solicitação preparada"
+                            readonly></textarea>
+
+                        <div class="quote-actions">
+                            <a id="send-whatsapp"
+                                class="button button-whatsapp"
+                                href="#"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Enviar pelo WhatsApp
+                            </a>
+                            <a id="send-email"
+                                class="button button-outline"
+                                href="#"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Enviar pelo Gmail
+                            </a>
+                        </div>
+
+                        <button type="button"
+                            class="button button-outline"
+                            id="copy-quote">
+                            Copiar solicitação
+                        </button>
+
+                    </div>
+
+                    <p id="form-status" role="status"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="container footer-row">
+
+            <a class="brand" href="#inicio">
+                <img class="brand-logo" src="IMG/logo-brizolla.png" alt="Brizolla Locações">
+            </a>
+
+            <p>Cascavel - Paraná</p>
+
+            <p>
+                © <span id="year"></span>
+                BRIZOLLA Locações.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <div class="floating-contacts" aria-label="Contatos rápidos">
+        <a class="floating-contact floating-contact-whatsapp"
+            href="https://wa.me/5545999166166?text=Ol%C3%A1%20Brizolla%2C%20tudo%20certo%3F%20Quero%20fazer%20um%20or%C3%A7amento%20com%20voc%C3%AAs%20para%20um%20servi%C3%A7o%21"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Fale conosco pelo WhatsApp"
+            title="WhatsApp">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.04 3.8 3.9-1.02A9.95 9.95 0 1 0 12.04 2Zm0 18.1a8.1 8.1 0 0 1-4.13-1.13l-.3-.18-2.32.61.62-2.26-.2-.32a8.1 8.1 0 1 1 6.33 3.28Zm4.45-6.07c-.24-.12-1.43-.7-1.65-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.92-1.18-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.02-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.47-.4-.4-.54-.41h-.46c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.69 2.58 4.1 3.62.57.25 1.01.4 1.36.51.57.18 1.09.15 1.5.09.46-.07 1.43-.59 1.63-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28Z"/>
+            </svg>
+        </a>
+        <a class="floating-contact floating-contact-gmail"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Brizollaserv%40gmail.com&amp;su=Or%C3%A7amento%20para%20um%20servi%C3%A7o&amp;body=Prezados(as)%2C%0A%0ASomos%20a%20%5Bnome%20da%20empresa%5D%20e%20temos%20interesse%20em%20contratar%20a%20Brizolla%20Loca%C3%A7%C3%B5es%20para%20a%20realiza%C3%A7%C3%A3o%20de%20um%20servi%C3%A7o.%20Solicitamos%2C%20por%20gentileza%2C%20o%20envio%20de%20uma%20proposta%20comercial%20com%20informa%C3%A7%C3%B5es%20sobre%20disponibilidade%2C%20valores%20e%20condi%C3%A7%C3%B5es%20de%20contrata%C3%A7%C3%A3o.%0A%0AServi%C3%A7o%20desejado%3A%20%5Bdescrever%20o%20servi%C3%A7o%5D%0ALocal%20de%20execu%C3%A7%C3%A3o%3A%20%5Bcidade%2Fendere%C3%A7o%5D%0AData%20ou%20per%C3%ADodo%20previsto%3A%20%5Binformar%5D%0AInforma%C3%A7%C3%B5es%20adicionais%3A%20%5Binformar%2C%20se%20necess%C3%A1rio%5D%0A%0AAgradecemos%20desde%20j%C3%A1%20e%20permanecemos%20%C3%A0%20disposi%C3%A7%C3%A3o%20para%20fornecer%20quaisquer%20esclarecimentos.%0A%0AAtenciosamente%2C%0A%5Bnome%20do%20respons%C3%A1vel%5D%0A%5Bcargo%5D%0A%5Bnome%20da%20empresa%5D"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Envie um e-mail para Brizolla"
+            title="Gmail">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4.5 19V6.5L12 12l7.5-5.5V19" fill="none" stroke="#EA4335" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M4.5 7v12" fill="none" stroke="#34A853" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M19.5 7v12" fill="none" stroke="#4285F4" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M4.5 6.5 12 12l7.5-5.5" fill="none" stroke="#EA4335" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M4.5 6.5 12 12" fill="none" stroke="#FBBC04" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+        </a>
+    </div>
+
+    <dialog id="vehicle-dialog"
+        class="vehicle-dialog"
+        aria-labelledby="vehicle-dialog-title">
+        <button type="button"
+            id="close-vehicle-dialog"
+            class="vehicle-dialog-close"
+            aria-label="Fechar descrição">
+            ×
+        </button>
+        <div class="vehicle-dialog-content">
+            <img id="vehicle-dialog-image"
+                class="vehicle-dialog-image"
+                alt="">
+            <div class="vehicle-dialog-details">
+                <p class="eyebrow" id="vehicle-dialog-type"></p>
+                <h2 id="vehicle-dialog-title"></h2>
+                <p id="vehicle-dialog-description"></p>
+                <div id="vehicle-dialog-specs"></div>
+                <button type="button"
+                    id="vehicle-dialog-request"
+                    class="button"
+                    data-vehicle="">
+                    Solicitar orçamento
+                </button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- AMPLIAÇÃO DAS FOTOS -->
+    <dialog id="lightbox" aria-label="Visualização da foto">
+
+        <button id="close-lightbox" aria-label="Fechar">
+            ×
+        </button>
+
+        <img id="lightbox-image" alt="">
+
+        <p id="lightbox-caption"></p>
+
+    </dialog>
+
+</body>
+</html>
